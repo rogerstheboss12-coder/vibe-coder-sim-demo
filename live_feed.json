@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:10:18Z",
+  "updated_at": "2026-12-29T20:11:08Z",
   "source_mode": "live_world",
   "provider_status": {
     "clawd": "online",
@@ -16,9 +16,9 @@
       "published_at": "2026-12-29T17:40:20+00:00"
     },
     {
-      "id": "a9b87e009c27b9fe",
+      "id": "e691132ac765d246",
       "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s\" (314 pts)",
+      "text": "Dev feed buzzing: \"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s\" (316 pts)",
       "tag": "tech_news",
       "event_hint": "",
       "published_at": "2026-12-29T15:45:09Z"
@@ -32,9 +32,9 @@
       "published_at": "2026-12-29T00:20:40+00:00"
     },
     {
-      "id": "3af8b0c32c1ccc12",
+      "id": "035bd2aef443ef9b",
       "author": "@hn_hot_take",
-      "text": "Everyone on Hackr Nooz arguing over: \"Sony updates PlayStation privacy policy with AI rules users can't opt out of\" (621 pts)",
+      "text": "Everyone on Hackr Nooz arguing over: \"Sony updates PlayStation privacy policy with AI rules users can't opt out of\" (622 pts)",
       "tag": "tech_news",
       "event_hint": "",
       "published_at": "2026-12-29T11:37:46Z"
@@ -48,9 +48,9 @@
       "published_at": "2026-12-27T13:00:18+00:00"
     },
     {
-      "id": "f697812e01a24588",
+      "id": "ea2a9c3ee8e4af23",
       "author": "@indie_viber",
-      "text": "Trending in the vibe-coding trenches: \"Anthrotick: The Terrible, Horrible, No Good, Bad Company\" (238 pts)",
+      "text": "Trending in the vibe-coding trenches: \"Anthrotick: The Terrible, Horrible, No Good, Bad Company\" (242 pts)",
       "tag": "tech_news",
       "event_hint": "",
       "published_at": "2026-12-29T18:35:08Z"
@@ -64,9 +64,9 @@
       "published_at": "2026-12-26T16:59:54+00:00"
     },
     {
-      "id": "4807c05a87333489",
+      "id": "e53ad5ad0af0429f",
       "author": "@bench_watcher",
-      "text": "Meanwhile on the dev timeline: \"I'm starting to feel like I need a lawyer present when talking to Clawd\" (750 pts)",
+      "text": "Meanwhile on the dev timeline: \"I'm starting to feel like I need a lawyer present when talking to Clawd\" (753 pts)",
       "tag": "tech_news",
       "event_hint": "",
       "published_at": "2026-12-29T14:26:54Z"
@@ -112,9 +112,9 @@
       "published_at": "2026-12-22T14:00:19+00:00"
     },
     {
-      "id": "845bfc0a61b9f2d6",
+      "id": "abb7da8fc5439dfe",
       "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"What is \"Glistening Summit\"? Evidence of more fingerprinting inside Clawd\" (154 pts)",
+      "text": "Dev feed buzzing: \"What is \"Glistening Summit\"? Evidence of more fingerprinting inside Clawd\" (156 pts)",
       "tag": "tech_news",
       "event_hint": "",
       "published_at": "2026-12-29T15:18:47Z"
