@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:11:08Z",
+  "updated_at": "2026-12-29T20:48:54Z",
   "source_mode": "live_world",
   "provider_status": {
     "clawd": "online",
@@ -16,9 +16,9 @@
       "published_at": "2026-12-29T17:40:20+00:00"
     },
     {
-      "id": "e691132ac765d246",
+      "id": "51ec77a28631310b",
       "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s\" (316 pts)",
+      "text": "Dev feed buzzing: \"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s\" (338 pts)",
       "tag": "tech_news",
       "event_hint": "",
       "published_at": "2026-12-29T15:45:09Z"
@@ -32,9 +32,9 @@
       "published_at": "2026-12-29T00:20:40+00:00"
     },
     {
-      "id": "035bd2aef443ef9b",
+      "id": "220b45222899f818",
       "author": "@hn_hot_take",
-      "text": "Everyone on Hackr Nooz arguing over: \"Sony updates PlayStation privacy policy with AI rules users can't opt out of\" (622 pts)",
+      "text": "Everyone on Hackr Nooz arguing over: \"Sony updates PlayStation privacy policy with AI rules users can't opt out of\" (652 pts)",
       "tag": "tech_news",
       "event_hint": "",
       "published_at": "2026-12-29T11:37:46Z"
@@ -48,9 +48,9 @@
       "published_at": "2026-12-27T13:00:18+00:00"
     },
     {
-      "id": "ea2a9c3ee8e4af23",
+      "id": "9c6aa6f91e566a44",
       "author": "@indie_viber",
-      "text": "Trending in the vibe-coding trenches: \"Anthrotick: The Terrible, Horrible, No Good, Bad Company\" (242 pts)",
+      "text": "Trending in the vibe-coding trenches: \"Anthrotick: The Terrible, Horrible, No Good, Bad Company\" (347 pts)",
       "tag": "tech_news",
       "event_hint": "",
       "published_at": "2026-12-29T18:35:08Z"
@@ -64,9 +64,9 @@
       "published_at": "2026-12-26T16:59:54+00:00"
     },
     {
-      "id": "e53ad5ad0af0429f",
+      "id": "93daea12e83c0a20",
       "author": "@bench_watcher",
-      "text": "Meanwhile on the dev timeline: \"I'm starting to feel like I need a lawyer present when talking to Clawd\" (753 pts)",
+      "text": "Meanwhile on the dev timeline: \"I'm starting to feel like I need a lawyer present when talking to Clawd\" (790 pts)",
       "tag": "tech_news",
       "event_hint": "",
       "published_at": "2026-12-29T14:26:54Z"
@@ -80,9 +80,9 @@
       "published_at": "2026-12-24T16:46:30+00:00"
     },
     {
-      "id": "31f71fbfa32c026b",
+      "id": "6be42d73ca998d7c",
       "author": "@ship_or_die",
-      "text": "Benchmarks & drama: \"Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong\" (31 pts)",
+      "text": "Benchmarks & drama: \"Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong\" (37 pts)",
       "tag": "tech_news",
       "event_hint": "",
       "published_at": "2026-12-29T16:35:56Z"
@@ -96,12 +96,12 @@
       "published_at": "2026-12-22T20:12:56+00:00"
     },
     {
-      "id": "c023d19698bc04b4",
+      "id": "4ca10cc80a0d9a7a",
       "author": "@token_burner",
-      "text": "Indie dev radar: \"Anthrotick removes Clawd feature that silently scanned your devices\" (566 pts)",
+      "text": "Indie dev radar: \"AI Dominates Hackr Nooz: All Top Stories Are AI-Related, 6 About Anthrotick\"",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-29T11:12:53Z"
+      "published_at": "2026-12-29T20:40:52Z"
     },
     {
       "id": "e88162fd7faf190b",
@@ -112,12 +112,12 @@
       "published_at": "2026-12-22T14:00:19+00:00"
     },
     {
-      "id": "abb7da8fc5439dfe",
+      "id": "08fe2aaab81ced9e",
       "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"What is \"Glistening Summit\"? Evidence of more fingerprinting inside Clawd\" (156 pts)",
+      "text": "Dev feed buzzing: \"Anthrotick removes Clawd feature that silently scanned your devices\" (588 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-29T15:18:47Z"
+      "published_at": "2026-12-29T11:12:53Z"
     },
     {
       "id": "f9f6f221c245083b",
@@ -128,12 +128,12 @@
       "published_at": "2026-12-21T20:12:46+00:00"
     },
     {
-      "id": "b42bf49d7850b11a",
+      "id": "f0637f23a3a637ef",
       "author": "@hn_hot_take",
-      "text": "Everyone on Hackr Nooz arguing over: \"Be careful, you cannot trust vibe coded projects even if they are open source\" (220 pts)",
+      "text": "Everyone on Hackr Nooz arguing over: \"What is \"Glistening Summit\"? Evidence of more fingerprinting inside Clawd\" (163 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-29T15:20:13Z"
+      "published_at": "2026-12-29T15:18:47Z"
     },
     {
       "id": "f473545cac7482e3",
@@ -144,17 +144,17 @@
       "published_at": "2026-12-18T17:06:49+00:00"
     },
     {
-      "id": "fa6f82caaba9f3db",
+      "id": "0d653ba4ec446bc9",
       "author": "@indie_viber",
-      "text": "Trending in the vibe-coding trenches: \"Removing a fraud prevention test from Clawd\" (1066 pts)",
+      "text": "Trending in the vibe-coding trenches: \"Removing a fraud prevention test from Clawd\" (1072 pts)",
       "tag": "tech_news",
       "event_hint": "",
       "published_at": "2026-12-29T01:18:53Z"
     },
     {
-      "id": "65eaaf810a35f3f3",
+      "id": "3fc7371db691f311",
       "author": "@bench_watcher",
-      "text": "Meanwhile on the dev timeline: \"Clawd Deleted the Work. Anthrotick Filed the Patent. You're Holding the Bag\" (42 pts)",
+      "text": "Meanwhile on the dev timeline: \"Clawd Deleted the Work. Anthrotick Filed the Patent. You're Holding the Bag\" (56 pts)",
       "tag": "tech_news",
       "event_hint": "",
       "published_at": "2026-12-29T19:02:16Z"
