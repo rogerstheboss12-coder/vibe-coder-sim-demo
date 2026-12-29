@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Vibe Coder Simulator | Official Launch Trailer</title>
+  <meta name="description" content="Watch and download the 42-second Vibe Coder Simulator launch trailer in 9:16 vertical phone and 16:9 widescreen cuts, then play the free web demo right in your browser.">
+  <meta name="theme-color" content="#120b1e">
+  <link rel="icon" type="image/png" href="./index.icon.png">
+  <link rel="apple-touch-icon" href="./index.apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vibe Coder Simulator | Official Launch Trailer">
+  <meta property="og:description" content="From your first 2013 PC to shipping indie hits on Fume. Watch both 9:16 and 16:9 trailer cuts and play the free web demo.">
+  <meta property="og:url" content="https://rogerstheboss12-coder.github.io/vibe-coder-sim-demo/trailer.html">
+  <meta property="og:image" content="https://rogerstheboss12-coder.github.io/vibe-coder-sim-demo/index.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vibe Coder Simulator | Official Launch Trailer">
+  <meta name="twitter:description" content="Watch the 42-second trailer with full voiceover and chiptune soundtrack, then play the free web demo.">
+  <meta name="twitter:image" content="https://rogerstheboss12-coder.github.io/vibe-coder-sim-demo/index.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-base: #10091c;
+      --bg-surface: #19112b;
+      --bg-elevated: #23183b;
+      --border-subtle: rgba(164, 144, 224, 0.22);
+      --border-strong: rgba(245, 200, 76, 0.45);
+      --text-primary: #f5f2ff;
+      --text-muted: #b8afd0;
+      --accent-gold: #f5c84c;
+      --accent-cyan: #3ef0ff;
+      --accent-emerald: #3ce896;
+      --accent-emerald-hover: #53f3a7;
+      --text-on-emerald: #0a1a12;
+
+      --text-heading: 1.0625rem;
+      --text-body: 0.9375rem;
+      --text-sm: 0.8125rem;
+
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --radius-sm: 8px;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      font-family: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      background-color: var(--bg-base);
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(98, 60, 198, 0.32), transparent 70%),
+        radial-gradient(circle at 14% 22%, rgba(245, 200, 76, 0.14) 1px, transparent 1.5px),
+        radial-gradient(circle at 86% 18%, rgba(62, 240, 255, 0.16) 1px, transparent 1.5px),
+        radial-gradient(circle at 72% 78%, rgba(245, 200, 76, 0.12) 1px, transparent 1.5px),
+        radial-gradient(circle at 24% 84%, rgba(62, 240, 255, 0.12) 1px, transparent 1.5px);
+      background-size: 100% 100%, 240px 240px, 310px 310px, 280px 280px, 350px 350px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Compact single-line header */
+    .site-header {
+      border-bottom: 1px solid rgba(164, 144, 224, 0.14);
+      background: rgba(16, 9, 28, 0.72);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      height: 52px;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      image-rendering: pixelated;
+      flex-shrink: 0;
+      border: 1px solid rgba(245, 200, 76, 0.35);
+    }
+
+    .brand-wordmark {
+      font-family: 'Silkscreen', 'Space Grotesk', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--accent-gold);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .header-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .header-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 36px;
+      padding: 0 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--text-primary);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: border-color 180ms var(--ease-out), background-color 180ms var(--ease-out), transform 180ms var(--ease-out);
+    }
+
+    .header-btn:hover {
+      border-color: rgba(62, 240, 255, 0.5);
+      background: var(--bg-elevated);
+    }
+
+    .header-btn:focus-visible,
+    .seg-tab:focus-visible,
+    .primary-cta:focus-visible,
+    .download-btn:focus-visible,
+    .inline-dl:focus-visible {
+      outline: 2px solid var(--accent-cyan);
+      outline-offset: 2px;
+    }
+
+    .header-play {
+      display: inline-flex;
+      align-items: center;
+      height: 36px;
+      padding: 0 14px;
+      border-radius: var(--radius-sm);
+      background: rgba(60, 232, 150, 0.14);
+      border: 1px solid rgba(60, 232, 150, 0.45);
+      color: var(--accent-emerald);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background-color 180ms var(--ease-out), border-color 180ms var(--ease-out);
+    }
+
+    .header-play:hover {
+      background: rgba(60, 232, 150, 0.24);
+      border-color: var(--accent-emerald);
+    }
+
+    /* Main content opens immediately into the cinema stage */
+    main {
+      flex: 1;
+      padding: 14px 0 12px;
+    }
+
+    .cinema-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px 24px;
+      margin-bottom: 14px;
+    }
+
+    .title-block h1 {
+      margin: 0;
+      font-size: clamp(1.55rem, 2.8vw, 2.15rem);
+      font-weight: 700;
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+      color: var(--text-primary);
+    }
+
+    .title-block p {
+      margin: 5px 0 0;
+      font-size: var(--text-body);
+      line-height: 1.4;
+      color: var(--text-muted);
+      max-width: 62ch;
+    }
+
+    /* Connected segmented format switcher */
+    .segmented-control {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      gap: 4px;
+    }
+
+    .seg-tab {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      padding: 8px 13px;
+      border-radius: 7px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out);
+    }
+
+    .seg-tab:hover {
+      color: var(--text-primary);
+    }
+
+    .seg-tab[aria-selected="true"] {
+      background: var(--bg-elevated);
+      color: var(--accent-gold);
+      box-shadow: inset 0 0 0 1px rgba(245, 200, 76, 0.35);
+    }
+
+    /* Video Cinema Stage */
+    .cinema-stage {
+      position: relative;
+      display: grid;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .cinema-stage[data-mode="both"] {
+      grid-template-columns: 688px 218px;
+      justify-content: center;
+      gap: 24px;
+    }
+
+    .cinema-stage[data-mode="16x9"] {
+      grid-template-columns: minmax(0, 880px);
+      justify-content: center;
+    }
+
+    .cinema-stage[data-mode="9x16"] {
+      grid-template-columns: minmax(0, 340px);
+      justify-content: center;
+    }
+
+    .player-slot {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    /* Keep inactive video mounted so metadata always loads reliably */
+    .player-slot.is-inactive {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .video-frame {
+      position: relative;
+      background: #090512;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      overflow: hidden;
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.48);
+    }
+
+    .video-frame--wide {
+      aspect-ratio: 16 / 9;
+      width: 100%;
+    }
+
+    .video-frame--tall {
+      aspect-ratio: 9 / 16;
+      width: 100%;
+    }
+
+    .cinema-stage[data-mode="both"] .video-frame--wide,
+    .cinema-stage[data-mode="both"] .video-frame--tall {
+      height: 387px;
+      width: 100%;
+    }
+
+    .video-frame video {
+      display: block;
+      width: 100%;
+      height: 100%;
+      background: #090512;
+      object-fit: contain;
+    }
+
+    .player-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 2px 0;
+    }
+
+    .player-meta {
+      min-width: 0;
+    }
+
+    .player-title {
+      margin: 0;
+      font-size: var(--text-heading);
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--text-primary);
+    }
+
+    .player-specs {
+      margin: 2px 0 0;
+      font-size: var(--text-sm);
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .inline-dl {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 11px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--text-primary);
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: border-color 180ms var(--ease-out), background-color 180ms var(--ease-out);
+    }
+
+    .inline-dl:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-elevated);
+      color: var(--accent-gold);
+    }
+
+    .cinema-stage[data-mode="both"] #slot-9x16 .inline-dl {
+      display: none;
+    }
+
+    /* Primary CTA + Direct Download Action Dock */
+    .action-dock {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(164, 144, 224, 0.16);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 20px;
+    }
+
+    .primary-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 50px;
+      padding: 0 28px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, var(--accent-emerald) 0%, #26d47d 100%);
+      color: var(--text-on-emerald);
+      font-size: var(--text-heading);
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      box-shadow: 0 10px 28px rgba(60, 232, 150, 0.28);
+      transition: transform 180ms var(--ease-out), background-color 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
+    }
+
+    .primary-cta:hover {
+      background: linear-gradient(135deg, var(--accent-emerald-hover) 0%, var(--accent-emerald) 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 34px rgba(60, 232, 150, 0.38);
+    }
+
+    .primary-cta:active {
+      transform: translateY(0);
+    }
+
+    .download-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .download-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 16px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      font-size: var(--text-body);
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      transition: border-color 180ms var(--ease-out), background-color 180ms var(--ease-out), transform 180ms var(--ease-out);
+    }
+
+    .download-btn:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-elevated);
+      transform: translateY(-1px);
+    }
+
+    .download-size {
+      color: var(--text-muted);
+      font-weight: 500;
+      font-size: var(--text-sm);
+    }
+
+    .site-footer {
+      border-top: 1px solid rgba(164, 144, 224, 0.12);
+      padding: 10px 0;
+      font-size: var(--text-sm);
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 16px;
+    }
+
+    .icon-svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    .icon-svg--lg {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+    }
+
+    /* Responsive mobile-first polish */
+    @media (max-width: 959px) {
+      .desktop-only-tab {
+        display: none;
+      }
+
+      .cinema-stage[data-mode="both"] {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .cinema-stage[data-mode="both"] .video-frame--wide,
+      .cinema-stage[data-mode="both"] .video-frame--tall {
+        height: auto;
+        width: 100%;
+      }
+
+      .cinema-stage[data-mode="9x16"] {
+        grid-template-columns: minmax(0, 340px);
+      }
+
+      .cinema-stage[data-mode="9x16"] .video-frame--tall {
+        max-height: 54dvh;
+        width: auto;
+        margin: 0 auto;
+      }
+
+      .segmented-control {
+        width: 100%;
+      }
+
+      .seg-tab {
+        flex: 1;
+        text-align: center;
+      }
+
+      .action-dock {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .primary-cta {
+        width: 100%;
+      }
+
+      .download-group {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .download-btn {
+        padding: 0 12px;
+        font-size: var(--text-sm);
+      }
+    }
+
+    @media (max-width: 520px) {
+      .container {
+        padding: 0 14px;
+      }
+
+      .header-play {
+        display: none;
+      }
+
+      .brand-icon {
+        width: 24px;
+        height: 24px;
+      }
+
+      .brand-wordmark {
+        font-size: 0.78rem;
+      }
+
+      .header-btn {
+        padding: 0 10px;
+      }
+
+      .download-group {
+        grid-template-columns: 1fr;
+      }
+
+      .player-bar {
+        flex-wrap: wrap;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="./index.html" aria-label="Vibe Coder Simulator Web Demo">
+        <img class="brand-icon" src="./index.icon.png" alt="Vibe Coder Simulator icon" width="28" height="28">
+        <span class="brand-wordmark">Vibe Coder Simulator</span>
+      </a>
+      <div class="header-actions">
+        <button type="button" class="header-btn" id="share-btn">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+          </svg>
+          <span id="share-label">Share</span>
+        </button>
+        <a class="header-play" href="./index.html">Play Web Demo</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="cinema-top">
+        <div class="title-block">
+          <h1>Official Launch Trailer</h1>
+          <p>From your first 2013 PC to shipping indie hits on Fume. Sound on.</p>
+        </div>
+
+        <div class="segmented-control" role="tablist" aria-label="Trailer aspect ratio">
+          <button type="button" class="seg-tab desktop-only-tab" role="tab" id="tab-both" data-cut="both" aria-selected="true">Both cuts</button>
+          <button type="button" class="seg-tab" role="tab" id="tab-9x16" data-cut="9x16" aria-selected="false">Vertical 9:16 (Phone)</button>
+          <button type="button" class="seg-tab" role="tab" id="tab-16x9" data-cut="16x9" aria-selected="false">Widescreen 16:9</button>
+        </div>
+      </div>
+
+      <section class="cinema-stage" id="cinema-stage" data-mode="both" aria-label="Trailer video players">
+        <article class="player-slot" id="slot-16x9">
+          <div class="video-frame video-frame--wide">
+            <video
+              id="video-16x9"
+              controls
+              playsinline
+              webkit-playsinline
+              preload="metadata"
+              src="./trailer_16x9.mp4#t=2.5"
+              aria-label="Vibe Coder Simulator Widescreen 16:9 Trailer">
+              Your browser does not support HTML5 MP4 video.
+              <a href="./trailer_16x9.mp4">Download the 16:9 MP4 trailer</a>.
+            </video>
+          </div>
+          <div class="player-bar">
+            <div class="player-meta">
+              <h2 class="player-title">Widescreen Cut (16:9)</h2>
+              <p class="player-specs" id="specs-16x9">Desktop &amp; X share cut &middot; 1280&times;720 &middot; 0:42 &middot; 15.2 MB</p>
+            </div>
+            <a class="inline-dl" href="./trailer_16x9.mp4" download="vibe_coder_trailer_16x9.mp4">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Save MP4
+            </a>
+          </div>
+        </article>
+
+        <article class="player-slot" id="slot-9x16">
+          <div class="video-frame video-frame--tall">
+            <video
+              id="video-9x16"
+              controls
+              playsinline
+              webkit-playsinline
+              preload="metadata"
+              src="./trailer_9x16.mp4#t=2.5"
+              aria-label="Vibe Coder Simulator Vertical 9:16 Phone Trailer">
+              Your browser does not support HTML5 MP4 video.
+              <a href="./trailer_9x16.mp4">Download the 9:16 MP4 trailer</a>.
+            </video>
+          </div>
+          <div class="player-bar">
+            <div class="player-meta">
+              <h2 class="player-title">Phone / TikTok (9:16)</h2>
+              <p class="player-specs" id="specs-9x16">720&times;1280 &middot; 0:42 &middot; 8.4 MB</p>
+            </div>
+            <a class="inline-dl" href="./trailer_9x16.mp4" download="vibe_coder_trailer_9x16.mp4">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Save
+            </a>
+          </div>
+        </article>
+      </section>
+
+      <section class="action-dock" aria-label="Play game and download trailers">
+        <a class="primary-cta" href="./index.html">
+          <svg class="icon-svg--lg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <polygon points="6 4 20 12 6 20 6 4"></polygon>
+          </svg>
+          <span>PLAY FREE WEB DEMO</span>
+        </a>
+
+        <div class="download-group">
+          <a class="download-btn" href="./trailer_9x16.mp4" download="vibe_coder_trailer_9x16.mp4">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download 9:16 MP4</span>
+            <span class="download-size">8.4 MB</span>
+          </a>
+
+          <a class="download-btn" href="./trailer_16x9.mp4" download="vibe_coder_trailer_16x9.mp4">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download 16:9 MP4</span>
+            <span class="download-size">15.2 MB</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Vibe Coder Simulator &middot; Free browser sim for PC and mobile</span>
+      <span>H.264 MP4 &middot; AAC Stereo &middot; Ready for instant mobile playback</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const stage = document.getElementById('cinema-stage');
+      const slotWide = document.getElementById('slot-16x9');
+      const slotTall = document.getElementById('slot-9x16');
+      const vidWide = document.getElementById('video-16x9');
+      const vidTall = document.getElementById('video-9x16');
+      const tabs = Array.from(document.querySelectorAll('.seg-tab'));
+      const shareBtn = document.getElementById('share-btn');
+      const shareLabel = document.getElementById('share-label');
+
+      const mqMobile = window.matchMedia('(max-width: 959px)');
+
+      function formatDuration(sec) {
+        if (!Number.isFinite(sec) || sec <= 0) return '0:42';
+        const total = Math.round(sec);
+        const m = Math.floor(total / 60);
+        const s = String(total % 60).padStart(2, '0');
+        return m + ':' + s;
+      }
+
+      function setMode(mode) {
+        const resolved = (mqMobile.matches && mode === 'both') ? '9x16' : mode;
+        stage.dataset.mode = resolved;
+
+        tabs.forEach(function (tab) {
+          tab.setAttribute('aria-selected', String(tab.dataset.cut === resolved));
+        });
+
+        const showWide = (resolved === 'both' || resolved === '16x9');
+        const showTall = (resolved === 'both' || resolved === '9x16');
+
+        slotWide.classList.toggle('is-inactive', !showWide);
+        slotTall.classList.toggle('is-inactive', !showTall);
+
+        if (!showWide && !vidWide.paused) vidWide.pause();
+        if (!showTall && !vidTall.paused) vidTall.pause();
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          setMode(tab.dataset.cut);
+        });
+      });
+
+      function setupVideo(video, other, specsEl, prefix, sizeText) {
+        video.addEventListener('loadedmetadata', function () {
+          const dur = formatDuration(video.duration);
+          specsEl.textContent = prefix + ' \u00B7 ' + dur + ' \u00B7 ' + sizeText;
+        });
+
+        video.addEventListener('play', function () {
+          if (!other.paused) other.pause();
+          if (video.dataset.started !== '1') {
+            video.dataset.started = '1';
+            if (video.currentTime >= 2.2 && video.currentTime <= 2.8) {
+              video.currentTime = 0;
+            }
+          }
+        });
+      }
+
+      setupVideo(vidWide, vidTall, document.getElementById('specs-16x9'), 'Desktop & X share cut \u00B7 1280\u00D7720', '15.2 MB');
+      setupVideo(vidTall, vidWide, document.getElementById('specs-9x16'), '720\u00D71280', '8.4 MB');
+
+      const params = new URLSearchParams(window.location.search);
+      const requestedCut = params.get('cut');
+      if (requestedCut === '16x9' || requestedCut === '9x16') {
+        setMode(requestedCut);
+      } else {
+        setMode(mqMobile.matches ? '9x16' : 'both');
+      }
+
+      if (typeof mqMobile.addEventListener === 'function') {
+        mqMobile.addEventListener('change', function () {
+          if (mqMobile.matches && stage.dataset.mode === 'both') {
+            setMode('9x16');
+          }
+        });
+      }
+
+      shareBtn.addEventListener('click', async function () {
+        const url = window.location.href;
+        if (navigator.share) {
+          try {
+            await navigator.share({
+              title: 'Vibe Coder Simulator | Official Launch Trailer',
+              text: 'Watch the Vibe Coder Simulator launch trailer and play the free web demo!',
+              url: url
+            });
+            return;
+          } catch (err) {
+            if (err && err.name === 'AbortError') return;
+          }
+        }
+        try {
+          await navigator.clipboard.writeText(url);
+          shareLabel.textContent = 'Copied';
+          window.setTimeout(function () {
+            shareLabel.textContent = 'Share';
+          }, 2200);
+        } catch (_err) {
+          window.prompt('Copy trailer URL:', url);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
