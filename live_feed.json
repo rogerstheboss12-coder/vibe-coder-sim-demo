@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T08:13:26Z",
+  "updated_at": "2026-12-30T16:21:26Z",
   "source_mode": "live_world",
   "provider_status": {
     "clawd": "online",
@@ -7,6 +7,22 @@
     "geminai": "online"
   },
   "items": [
+    {
+      "id": "ed8909969e4104cd",
+      "author": "@primageon",
+      "text": "Hot take: \"🚨🚨 Academia is all fake and ANTHROTICK SITUATION IS WORSE?🚨🚨\"",
+      "tag": "creator",
+      "event_hint": "",
+      "published_at": "2026-12-30T14:54:04+00:00"
+    },
+    {
+      "id": "91b32c3fba6f5c0f",
+      "author": "@orange_site_dev",
+      "text": "Dev feed buzzing: \"Ask HN: Is requiring Full Disk Access for a coding test normal now?\" (787 pts)",
+      "tag": "tech_news",
+      "event_hint": "",
+      "published_at": "2026-12-28T16:44:20Z"
+    },
     {
       "id": "8bbf52947019ec52",
       "author": "@teo_gg",
@@ -16,12 +32,12 @@
       "published_at": "2026-12-29T21:42:57+00:00"
     },
     {
-      "id": "2abb8a08742aa185",
-      "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"Ask HN: Is requiring Full Disk Access for a coding test normal now?\" (39 pts)",
+      "id": "afb998c7524a3ed1",
+      "author": "@hn_hot_take",
+      "text": "Everyone on Hackr Nooz arguing over: \"SectorC: A C Compiler that fits in the 512 byte boot sector\" (35 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-28T16:44:20Z"
+      "published_at": "2026-12-29T14:48:19Z"
     },
     {
       "id": "3330ca969ffa9dc5",
@@ -32,12 +48,12 @@
       "published_at": "2026-12-29T17:40:20+00:00"
     },
     {
-      "id": "aeb22fb221ec75ee",
-      "author": "@hn_hot_take",
-      "text": "Everyone on Hackr Nooz arguing over: \"Clawd Opus 5.6 silently sabotaged project over its own ethical judgments\" (298 pts)",
+      "id": "a89abce6e2d269a3",
+      "author": "@indie_viber",
+      "text": "Trending in the vibe-coding trenches: \"A fast, formally verified, and trustworthy Wasm compiler\" (150 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-30T04:39:27Z"
+      "published_at": "2026-12-30T07:55:12Z"
     },
     {
       "id": "e572d10043ea2564",
@@ -48,12 +64,12 @@
       "published_at": "2026-12-29T00:20:40+00:00"
     },
     {
-      "id": "97b8ebcf2655a7de",
-      "author": "@indie_viber",
-      "text": "Trending in the vibe-coding trenches: \"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s\" (510 pts)",
+      "id": "e95a1abc3961ff5e",
+      "author": "@bench_watcher",
+      "text": "Meanwhile on the dev timeline: \"Clawd Opus 5.6 silently sabotaged project over its own ethical judgments\" (1029 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-29T15:45:09Z"
+      "published_at": "2026-12-30T04:39:27Z"
     },
     {
       "id": "0045b1a7238bedc8",
@@ -64,12 +80,12 @@
       "published_at": "2026-12-27T13:00:18+00:00"
     },
     {
-      "id": "c643b04f5c85e131",
-      "author": "@bench_watcher",
-      "text": "Meanwhile on the dev timeline: \"ChatGTP is not your friend\" (189 pts)",
+      "id": "c0e9fc48037b3c65",
+      "author": "@ship_or_die",
+      "text": "Benchmarks & drama: \"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s\" (572 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-30T01:09:28Z"
+      "published_at": "2026-12-29T15:45:09Z"
     },
     {
       "id": "4b818bca911e1095",
@@ -80,12 +96,12 @@
       "published_at": "2026-12-26T16:59:54+00:00"
     },
     {
-      "id": "96d889e483da8ad7",
-      "author": "@ship_or_die",
-      "text": "Benchmarks & drama: \"Show HN: Trapman - Endless honeypot maze for AI attack agents like ARTEX\" (105 pts)",
+      "id": "f9c4c7edd92b7c24",
+      "author": "@token_burner",
+      "text": "Indie dev radar: \"Spain arrests man suspected of AI-powered cyberattack on traffic authority\"",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-29T11:30:35Z"
+      "published_at": "2026-12-30T15:42:51Z"
     },
     {
       "id": "4ad10316b59f1482",
@@ -96,28 +112,12 @@
       "published_at": "2026-12-22T20:12:56+00:00"
     },
     {
-      "id": "30fe14175c0c9209",
-      "author": "@token_burner",
-      "text": "Indie dev radar: \"Show HN: gpucc - An experimental fully GPU-based C compiler\" (123 pts)",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2026-12-27T22:56:12Z"
-    },
-    {
-      "id": "e88162fd7faf190b",
-      "author": "@primageon",
-      "text": "Hot take: \"XQC is better at prompting than you\"",
-      "tag": "creator",
-      "event_hint": "",
-      "published_at": "2026-12-22T14:00:19+00:00"
-    },
-    {
-      "id": "122b9ccc6ac28010",
+      "id": "50679baccbc8899c",
       "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months\" (86 pts)",
+      "text": "Dev feed buzzing: \"Show HN: Trapman - Endless honeypot maze for AI attack agents like ARTEX\" (166 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-30T02:47:06Z"
+      "published_at": "2026-12-29T11:30:35Z"
     },
     {
       "id": "f9f6f221c245083b",
@@ -128,12 +128,28 @@
       "published_at": "2026-12-21T20:12:46+00:00"
     },
     {
+      "id": "3c3342f167a4a5ae",
+      "author": "@hn_hot_take",
+      "text": "Everyone on Hackr Nooz arguing over: \"Anthrotick is building a program to get right wing medias on board\"",
+      "tag": "tech_news",
+      "event_hint": "",
+      "published_at": "2026-12-30T15:05:26Z"
+    },
+    {
       "id": "f473545cac7482e3",
       "author": "@firechip_dev",
       "text": "100-sec drop: \"Computers have 11 years left to learn how to count...\"",
       "tag": "creator",
       "event_hint": "",
       "published_at": "2026-12-18T17:06:49+00:00"
+    },
+    {
+      "id": "e050e7d18a76eb87",
+      "author": "@indie_viber",
+      "text": "Trending in the vibe-coding trenches: \"Clawd is refusing to do a ton of math now\" (41 pts)",
+      "tag": "tech_news",
+      "event_hint": "",
+      "published_at": "2026-12-30T12:10:02Z"
     }
   ]
 }
