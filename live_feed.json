@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:21:26Z",
+  "updated_at": "2026-12-30T22:16:04Z",
   "source_mode": "live_world",
   "provider_status": {
     "clawd": "online",
@@ -8,20 +8,20 @@
   },
   "items": [
     {
-      "id": "ed8909969e4104cd",
+      "id": "87417fc821540370",
       "author": "@primageon",
-      "text": "Hot take: \"🚨🚨 Academia is all fake and ANTHROTICK SITUATION IS WORSE?🚨🚨\"",
+      "text": "Hot take: \"Skydive says NO\"",
       "tag": "creator",
       "event_hint": "",
-      "published_at": "2026-12-30T14:54:04+00:00"
+      "published_at": "2026-12-30T17:05:26+00:00"
     },
     {
-      "id": "91b32c3fba6f5c0f",
+      "id": "234bc32115e750c9",
       "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"Ask HN: Is requiring Full Disk Access for a coding test normal now?\" (787 pts)",
+      "text": "Dev feed buzzing: \"How LLMs work, an intuitive and visual guide\" (542 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-28T16:44:20Z"
+      "published_at": "2026-12-30T16:38:29Z"
     },
     {
       "id": "8bbf52947019ec52",
@@ -32,12 +32,12 @@
       "published_at": "2026-12-29T21:42:57+00:00"
     },
     {
-      "id": "afb998c7524a3ed1",
+      "id": "a47e3defc01772be",
       "author": "@hn_hot_take",
-      "text": "Everyone on Hackr Nooz arguing over: \"SectorC: A C Compiler that fits in the 512 byte boot sector\" (35 pts)",
+      "text": "Everyone on Hackr Nooz arguing over: \"Ask HN: Is requiring Full Disk Access for a coding test normal now?\" (1055 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-29T14:48:19Z"
+      "published_at": "2026-12-28T16:44:20Z"
     },
     {
       "id": "3330ca969ffa9dc5",
@@ -48,12 +48,12 @@
       "published_at": "2026-12-29T17:40:20+00:00"
     },
     {
-      "id": "a89abce6e2d269a3",
+      "id": "6d2b440d72e77092",
       "author": "@indie_viber",
-      "text": "Trending in the vibe-coding trenches: \"A fast, formally verified, and trustworthy Wasm compiler\" (150 pts)",
+      "text": "Trending in the vibe-coding trenches: \"Shrooms.md - recreational drugs for your agent\" (300 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-30T07:55:12Z"
+      "published_at": "2026-12-30T16:34:35Z"
     },
     {
       "id": "e572d10043ea2564",
@@ -64,12 +64,12 @@
       "published_at": "2026-12-29T00:20:40+00:00"
     },
     {
-      "id": "e95a1abc3961ff5e",
+      "id": "9b520dfb8ed8e5f4",
       "author": "@bench_watcher",
-      "text": "Meanwhile on the dev timeline: \"Clawd Opus 5.6 silently sabotaged project over its own ethical judgments\" (1029 pts)",
+      "text": "Meanwhile on the dev timeline: \"Show HN: Strict - Peer-to-peer Mack screen sharing powered by Tailscale\" (40 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-30T04:39:27Z"
+      "published_at": "2026-12-30T19:16:35Z"
     },
     {
       "id": "0045b1a7238bedc8",
@@ -80,12 +80,12 @@
       "published_at": "2026-12-27T13:00:18+00:00"
     },
     {
-      "id": "c0e9fc48037b3c65",
+      "id": "6435168f57e9c9d1",
       "author": "@ship_or_die",
-      "text": "Benchmarks & drama: \"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s\" (572 pts)",
+      "text": "Benchmarks & drama: \"SpaceX used Anthrotick AI to train Grok\" (371 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-29T15:45:09Z"
+      "published_at": "2026-12-30T18:09:34Z"
     },
     {
       "id": "4b818bca911e1095",
@@ -96,12 +96,12 @@
       "published_at": "2026-12-26T16:59:54+00:00"
     },
     {
-      "id": "f9c4c7edd92b7c24",
+      "id": "e7a5c689e7f1c745",
       "author": "@token_burner",
-      "text": "Indie dev radar: \"Spain arrests man suspected of AI-powered cyberattack on traffic authority\"",
+      "text": "Indie dev radar: \"SectorC: A C Compiler that fits in the 512 byte boot sector\" (91 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-30T15:42:51Z"
+      "published_at": "2026-12-29T14:48:19Z"
     },
     {
       "id": "4ad10316b59f1482",
@@ -112,12 +112,12 @@
       "published_at": "2026-12-22T20:12:56+00:00"
     },
     {
-      "id": "50679baccbc8899c",
+      "id": "a3dbd969f18c3917",
       "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"Show HN: Trapman - Endless honeypot maze for AI attack agents like ARTEX\" (166 pts)",
+      "text": "Dev feed buzzing: \"A fast, formally verified, and trustworthy Wasm compiler\" (195 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-29T11:30:35Z"
+      "published_at": "2026-12-30T07:55:12Z"
     },
     {
       "id": "f9f6f221c245083b",
@@ -128,12 +128,12 @@
       "published_at": "2026-12-21T20:12:46+00:00"
     },
     {
-      "id": "3c3342f167a4a5ae",
+      "id": "a1fdcc4fd2dd246e",
       "author": "@hn_hot_take",
-      "text": "Everyone on Hackr Nooz arguing over: \"Anthrotick is building a program to get right wing medias on board\"",
+      "text": "Everyone on Hackr Nooz arguing over: \"AI Memorized the Internet. That's Not Intelligence. - Yann LeCun [video]\"",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-30T15:05:26Z"
+      "published_at": "2026-12-30T20:20:51Z"
     },
     {
       "id": "f473545cac7482e3",
@@ -144,12 +144,12 @@
       "published_at": "2026-12-18T17:06:49+00:00"
     },
     {
-      "id": "e050e7d18a76eb87",
+      "id": "6aac1b5c79eebb24",
       "author": "@indie_viber",
-      "text": "Trending in the vibe-coding trenches: \"Clawd is refusing to do a ton of math now\" (41 pts)",
+      "text": "Trending in the vibe-coding trenches: \"The end of coding, and the beginning of doing\" (59 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-30T12:10:02Z"
+      "published_at": "2026-12-30T12:57:39Z"
     }
   ]
 }
