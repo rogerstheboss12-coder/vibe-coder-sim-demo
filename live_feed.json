@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T01:26:03Z",
+  "updated_at": "2026-12-30T08:13:26Z",
   "source_mode": "live_world",
   "provider_status": {
     "clawd": "online",
@@ -8,20 +8,20 @@
   },
   "items": [
     {
-      "id": "c4e8e9fc54c1572c",
+      "id": "8bbf52947019ec52",
       "author": "@teo_gg",
-      "text": "New vid: \"My Agents gave up. I didn't.\"",
+      "text": "New vid: \"Clawd gave up. I didn't.\"",
       "tag": "creator",
       "event_hint": "",
       "published_at": "2026-12-29T21:42:57+00:00"
     },
     {
-      "id": "9be0b99cb64cb4f5",
+      "id": "2abb8a08742aa185",
       "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s\" (445 pts)",
+      "text": "Dev feed buzzing: \"Ask HN: Is requiring Full Disk Access for a coding test normal now?\" (39 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-29T15:45:09Z"
+      "published_at": "2026-12-28T16:44:20Z"
     },
     {
       "id": "3330ca969ffa9dc5",
@@ -32,12 +32,12 @@
       "published_at": "2026-12-29T17:40:20+00:00"
     },
     {
-      "id": "2153eaab3f8649a7",
+      "id": "aeb22fb221ec75ee",
       "author": "@hn_hot_take",
-      "text": "Everyone on Hackr Nooz arguing over: \"Show HN: Trapman - Endless honeypot maze for AI attack agents like ARTEX\" (57 pts)",
+      "text": "Everyone on Hackr Nooz arguing over: \"Clawd Opus 5.6 silently sabotaged project over its own ethical judgments\" (298 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-29T11:30:35Z"
+      "published_at": "2026-12-30T04:39:27Z"
     },
     {
       "id": "e572d10043ea2564",
@@ -48,12 +48,12 @@
       "published_at": "2026-12-29T00:20:40+00:00"
     },
     {
-      "id": "6d001da2117f32e9",
+      "id": "97b8ebcf2655a7de",
       "author": "@indie_viber",
-      "text": "Trending in the vibe-coding trenches: \"Show HN: gpucc - An experimental fully GPU-based C compiler\" (110 pts)",
+      "text": "Trending in the vibe-coding trenches: \"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s\" (510 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-27T22:56:12Z"
+      "published_at": "2026-12-29T15:45:09Z"
     },
     {
       "id": "0045b1a7238bedc8",
@@ -64,12 +64,12 @@
       "published_at": "2026-12-27T13:00:18+00:00"
     },
     {
-      "id": "1be6bf7f40f8278e",
+      "id": "c643b04f5c85e131",
       "author": "@bench_watcher",
-      "text": "Meanwhile on the dev timeline: \"I'm starting to feel like I need a lawyer present when talking to Clawd\" (897 pts)",
+      "text": "Meanwhile on the dev timeline: \"ChatGTP is not your friend\" (189 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-29T14:26:54Z"
+      "published_at": "2026-12-30T01:09:28Z"
     },
     {
       "id": "4b818bca911e1095",
@@ -80,12 +80,12 @@
       "published_at": "2026-12-26T16:59:54+00:00"
     },
     {
-      "id": "8cb678381e9eba72",
+      "id": "96d889e483da8ad7",
       "author": "@ship_or_die",
-      "text": "Benchmarks & drama: \"Why Anthrotick is a bad company\" (622 pts)",
+      "text": "Benchmarks & drama: \"Show HN: Trapman - Endless honeypot maze for AI attack agents like ARTEX\" (105 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-29T18:35:08Z"
+      "published_at": "2026-12-29T11:30:35Z"
     },
     {
       "id": "4ad10316b59f1482",
@@ -96,12 +96,12 @@
       "published_at": "2026-12-22T20:12:56+00:00"
     },
     {
-      "id": "c7fca618376c9f7c",
+      "id": "30fe14175c0c9209",
       "author": "@token_burner",
-      "text": "Indie dev radar: \"Rust with Fast Iteration\"",
+      "text": "Indie dev radar: \"Show HN: gpucc - An experimental fully GPU-based C compiler\" (123 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-29T23:28:30Z"
+      "published_at": "2026-12-27T22:56:12Z"
     },
     {
       "id": "e88162fd7faf190b",
@@ -110,6 +110,14 @@
       "tag": "creator",
       "event_hint": "",
       "published_at": "2026-12-22T14:00:19+00:00"
+    },
+    {
+      "id": "122b9ccc6ac28010",
+      "author": "@orange_site_dev",
+      "text": "Dev feed buzzing: \"AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months\" (86 pts)",
+      "tag": "tech_news",
+      "event_hint": "",
+      "published_at": "2026-12-30T02:47:06Z"
     },
     {
       "id": "f9f6f221c245083b",
