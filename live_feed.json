@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:16:04Z",
+  "updated_at": "2026-12-31T02:52:35Z",
   "source_mode": "live_world",
   "provider_status": {
     "clawd": "online",
@@ -7,6 +7,22 @@
     "geminai": "online"
   },
   "items": [
+    {
+      "id": "13783c9b2882ce92",
+      "author": "@teo_gg",
+      "text": "New vid: \"I'm back! t3os is here + fun T3 Code news + various crashouts\"",
+      "tag": "creator",
+      "event_hint": "",
+      "published_at": "2026-12-31T01:48:23+00:00"
+    },
+    {
+      "id": "9101333fd7c5dbfd",
+      "author": "@orange_site_dev",
+      "text": "Dev feed buzzing: \"How LLMs work, an intuitive and visual guide\" (772 pts)",
+      "tag": "tech_news",
+      "event_hint": "",
+      "published_at": "2026-12-30T16:38:29Z"
+    },
     {
       "id": "87417fc821540370",
       "author": "@primageon",
@@ -16,12 +32,12 @@
       "published_at": "2026-12-30T17:05:26+00:00"
     },
     {
-      "id": "234bc32115e750c9",
-      "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"How LLMs work, an intuitive and visual guide\" (542 pts)",
+      "id": "bfd6f247cb5ed253",
+      "author": "@hn_hot_take",
+      "text": "Everyone on Hackr Nooz arguing over: \"Shrooms.md - recreational drugs for your agent\" (420 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-30T16:38:29Z"
+      "published_at": "2026-12-30T16:34:35Z"
     },
     {
       "id": "8bbf52947019ec52",
@@ -32,12 +48,12 @@
       "published_at": "2026-12-29T21:42:57+00:00"
     },
     {
-      "id": "a47e3defc01772be",
-      "author": "@hn_hot_take",
-      "text": "Everyone on Hackr Nooz arguing over: \"Ask HN: Is requiring Full Disk Access for a coding test normal now?\" (1055 pts)",
+      "id": "33b7f0e56d22f305",
+      "author": "@indie_viber",
+      "text": "Trending in the vibe-coding trenches: \"Anthrotick replaced the spyware Umber Finch with another: Glistening Summit\" (70 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-28T16:44:20Z"
+      "published_at": "2026-12-31T01:14:32Z"
     },
     {
       "id": "3330ca969ffa9dc5",
@@ -48,12 +64,12 @@
       "published_at": "2026-12-29T17:40:20+00:00"
     },
     {
-      "id": "6d2b440d72e77092",
-      "author": "@indie_viber",
-      "text": "Trending in the vibe-coding trenches: \"Shrooms.md - recreational drugs for your agent\" (300 pts)",
+      "id": "f2b10cc6f967fd6c",
+      "author": "@bench_watcher",
+      "text": "Meanwhile on the dev timeline: \"SpaceX used Anthrotick AI to train Grok\" (463 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-30T16:34:35Z"
+      "published_at": "2026-12-30T18:09:34Z"
     },
     {
       "id": "e572d10043ea2564",
@@ -64,28 +80,12 @@
       "published_at": "2026-12-29T00:20:40+00:00"
     },
     {
-      "id": "9b520dfb8ed8e5f4",
-      "author": "@bench_watcher",
-      "text": "Meanwhile on the dev timeline: \"Show HN: Strict - Peer-to-peer Mack screen sharing powered by Tailscale\" (40 pts)",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2026-12-30T19:16:35Z"
-    },
-    {
-      "id": "0045b1a7238bedc8",
-      "author": "@teo_gg",
-      "text": "New vid: \"Anthrotick is being weird again...\"",
-      "tag": "creator",
-      "event_hint": "",
-      "published_at": "2026-12-27T13:00:18+00:00"
-    },
-    {
-      "id": "6435168f57e9c9d1",
+      "id": "38e59b21fbdc37ef",
       "author": "@ship_or_die",
-      "text": "Benchmarks & drama: \"SpaceX used Anthrotick AI to train Grok\" (371 pts)",
+      "text": "Benchmarks & drama: \"Ask HN: Is requiring Full Disk Access for a coding test normal now?\" (1093 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-30T18:09:34Z"
+      "published_at": "2026-12-28T16:44:20Z"
     },
     {
       "id": "4b818bca911e1095",
@@ -96,28 +96,12 @@
       "published_at": "2026-12-26T16:59:54+00:00"
     },
     {
-      "id": "e7a5c689e7f1c745",
-      "author": "@token_burner",
-      "text": "Indie dev radar: \"SectorC: A C Compiler that fits in the 512 byte boot sector\" (91 pts)",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2026-12-29T14:48:19Z"
-    },
-    {
       "id": "4ad10316b59f1482",
       "author": "@firechip_dev",
       "text": "100-sec drop: \"Anthrotick's best model now comes with a very long naughty list...\"",
       "tag": "creator",
       "event_hint": "",
       "published_at": "2026-12-22T20:12:56+00:00"
-    },
-    {
-      "id": "a3dbd969f18c3917",
-      "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"A fast, formally verified, and trustworthy Wasm compiler\" (195 pts)",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2026-12-30T07:55:12Z"
     },
     {
       "id": "f9f6f221c245083b",
@@ -128,28 +112,12 @@
       "published_at": "2026-12-21T20:12:46+00:00"
     },
     {
-      "id": "a1fdcc4fd2dd246e",
-      "author": "@hn_hot_take",
-      "text": "Everyone on Hackr Nooz arguing over: \"AI Memorized the Internet. That's Not Intelligence. - Yann LeCun [video]\"",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2026-12-30T20:20:51Z"
-    },
-    {
       "id": "f473545cac7482e3",
       "author": "@firechip_dev",
       "text": "100-sec drop: \"Computers have 11 years left to learn how to count...\"",
       "tag": "creator",
       "event_hint": "",
       "published_at": "2026-12-18T17:06:49+00:00"
-    },
-    {
-      "id": "6aac1b5c79eebb24",
-      "author": "@indie_viber",
-      "text": "Trending in the vibe-coding trenches: \"The end of coding, and the beginning of doing\" (59 pts)",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2026-12-30T12:57:39Z"
     }
   ]
 }
