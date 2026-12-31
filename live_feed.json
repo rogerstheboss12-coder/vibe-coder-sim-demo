@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:00:25Z",
+  "updated_at": "2026-12-31T23:21:18Z",
   "source_mode": "live_world",
   "provider_status": {
     "clawd": "degraded",
@@ -13,7 +13,23 @@
       "text": "Clawd Status Alert [DEGRADED PERFORMANCE]: Partially Degraded Service - devs switching to local Mack Mini weights!",
       "tag": "status",
       "event_hint": "rate_limit_529",
-      "published_at": "2026-12-31T18:00:25Z"
+      "published_at": "2026-12-31T23:21:18Z"
+    },
+    {
+      "id": "3e956781622c36b5",
+      "author": "@primageon",
+      "text": "Hot take: \"WTF is Anthrotick doing\"",
+      "tag": "creator",
+      "event_hint": "",
+      "published_at": "2026-12-31T19:48:27+00:00"
+    },
+    {
+      "id": "82f78016cd1e8f7d",
+      "author": "@orange_site_dev",
+      "text": "Dev feed buzzing: \"Clawd Sift Beacon Evidence\" (552 pts)",
+      "tag": "tech_news",
+      "event_hint": "",
+      "published_at": "2026-12-31T16:22:24Z"
     },
     {
       "id": "e7e9d92ad8a68413",
@@ -24,12 +40,12 @@
       "published_at": "2026-12-31T15:55:00+00:00"
     },
     {
-      "id": "520375774caf0892",
-      "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"ChatGTP Desktop uploads local code with training and analytics off\" (741 pts)",
+      "id": "f90b85234987014b",
+      "author": "@hn_hot_take",
+      "text": "Everyone on Hackr Nooz arguing over: \"Honest errors or fraud? AI audits of scientific papers raise host of questions\" (49 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T15:01:25Z"
+      "published_at": "2026-12-31T22:05:10Z"
     },
     {
       "id": "e3a8a75bcd7a333f",
@@ -40,12 +56,12 @@
       "published_at": "2026-12-31T14:05:02+00:00"
     },
     {
-      "id": "1f7919d65c49b4bd",
-      "author": "@hn_hot_take",
-      "text": "Everyone on Hackr Nooz arguing over: \"Clawd Sift Beacon Evidence\" (1175 pts)",
+      "id": "bc0c544d7364032a",
+      "author": "@indie_viber",
+      "text": "Trending in the vibe-coding trenches: \"ChatGTP Desktop uploads local code with training and analytics off\" (1240 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T08:50:46Z"
+      "published_at": "2026-12-31T15:01:25Z"
     },
     {
       "id": "87417fc821540370",
@@ -56,12 +72,12 @@
       "published_at": "2026-12-30T17:05:26+00:00"
     },
     {
-      "id": "7087795a2d2c50bf",
-      "author": "@indie_viber",
-      "text": "Trending in the vibe-coding trenches: \"\"Good Enough\" Local Inference on Mack\" (138 pts)",
+      "id": "9d2b646b7f991044",
+      "author": "@bench_watcher",
+      "text": "Meanwhile on the dev timeline: \"Opus 5.6 refuses to engage in jokes about Anthrotick or Dario\" (224 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T14:04:36Z"
+      "published_at": "2026-12-31T21:12:35Z"
     },
     {
       "id": "8bbf52947019ec52",
@@ -72,28 +88,12 @@
       "published_at": "2026-12-29T21:42:57+00:00"
     },
     {
-      "id": "d70d92dae069ee25",
-      "author": "@bench_watcher",
-      "text": "Meanwhile on the dev timeline: \"Researcher Used an EyePhone Camera and AI to Reconstruct Sound from a Vinyl Record\" (63 pts)",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2026-12-29T13:33:18Z"
-    },
-    {
-      "id": "3330ca969ffa9dc5",
-      "author": "@primageon",
-      "text": "Hot take: \"The Biggest Troll in Math\"",
-      "tag": "creator",
-      "event_hint": "",
-      "published_at": "2026-12-29T17:40:20+00:00"
-    },
-    {
-      "id": "66e42c2af8296195",
+      "id": "590fed4f630d695d",
       "author": "@ship_or_die",
-      "text": "Benchmarks & drama: \"Performance Prompts\" (186 pts)",
+      "text": "Benchmarks & drama: \"\"Good Enough\" Local Inference on Mack\" (235 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T12:15:39Z"
+      "published_at": "2026-12-31T14:04:36Z"
     },
     {
       "id": "e572d10043ea2564",
@@ -104,12 +104,12 @@
       "published_at": "2026-12-29T00:20:40+00:00"
     },
     {
-      "id": "8e33dd8c2cd86e58",
+      "id": "d5f0c3dd1a53be77",
       "author": "@token_burner",
-      "text": "Indie dev radar: \"9,502 programming languages in one self-reproducing loop\" (107 pts)",
+      "text": "Indie dev radar: \"Performance Prompts\" (289 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T13:55:13Z"
+      "published_at": "2026-12-31T12:15:39Z"
     },
     {
       "id": "4ad10316b59f1482",
@@ -120,12 +120,12 @@
       "published_at": "2026-12-22T20:12:56+00:00"
     },
     {
-      "id": "7b35249572aec234",
+      "id": "1dbf3e4249eceedb",
       "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"Macrosoft's AI Chief: 15 predictions for 2027\" (41 pts)",
+      "text": "Dev feed buzzing: \"Ask HN: Good Alternatives to Clawd?\"",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T16:34:00Z"
+      "published_at": "2026-12-31T22:05:00Z"
     },
     {
       "id": "f9f6f221c245083b",
@@ -136,12 +136,12 @@
       "published_at": "2026-12-21T20:12:46+00:00"
     },
     {
-      "id": "bd6f0b00899df423",
+      "id": "88c9616e795f1b87",
       "author": "@hn_hot_take",
-      "text": "Everyone on Hackr Nooz arguing over: \"Clawd sent plaintext chat titles to third-party tracker via cloaked subdomain\" (40 pts)",
+      "text": "Everyone on Hackr Nooz arguing over: \"Researcher Used an EyePhone Camera and AI to Reconstruct Sound from a Vinyl Record\" (126 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T16:22:24Z"
+      "published_at": "2026-12-29T13:33:18Z"
     },
     {
       "id": "f473545cac7482e3",
@@ -152,20 +152,20 @@
       "published_at": "2026-12-18T17:06:49+00:00"
     },
     {
-      "id": "18c0f5561f20d2c8",
+      "id": "546953ae28f29112",
       "author": "@indie_viber",
-      "text": "Trending in the vibe-coding trenches: \"Unrequested \"safety\" changes by Clawd\" (66 pts)",
+      "text": "Trending in the vibe-coding trenches: \"Clawd Shannon: Scientific Aspects of Juggling (1993) [pdf]\"",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T13:49:01Z"
+      "published_at": "2026-12-31T22:05:00Z"
     },
     {
-      "id": "a695eef2ec16f71b",
+      "id": "fccb73fb203ba9cb",
       "author": "@bench_watcher",
-      "text": "Meanwhile on the dev timeline: \"OpenAyy Lost More Money in 3 Months Than Anthrotick Has in Its History\" (135 pts)",
+      "text": "Meanwhile on the dev timeline: \"9,502 programming languages in one self-reproducing loop\" (151 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T15:09:24Z"
+      "published_at": "2026-12-31T13:55:13Z"
     }
   ]
 }
