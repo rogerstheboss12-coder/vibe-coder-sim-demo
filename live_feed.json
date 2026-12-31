@@ -1,12 +1,52 @@
 {
-  "updated_at": "2026-12-31T10:00:48Z",
+  "updated_at": "2026-12-31T18:00:25Z",
   "source_mode": "live_world",
   "provider_status": {
-    "clawd": "online",
+    "clawd": "degraded",
     "openayy": "online",
     "geminai": "online"
   },
   "items": [
+    {
+      "id": "7e20a1bf5f67ccf4",
+      "author": "@clawd_status",
+      "text": "Clawd Status Alert [DEGRADED PERFORMANCE]: Partially Degraded Service - devs switching to local Mack Mini weights!",
+      "tag": "status",
+      "event_hint": "rate_limit_529",
+      "published_at": "2026-12-31T18:00:25Z"
+    },
+    {
+      "id": "e7e9d92ad8a68413",
+      "author": "@teo_gg",
+      "text": "New vid: \"I made a new thing\"",
+      "tag": "creator",
+      "event_hint": "",
+      "published_at": "2026-12-31T15:55:00+00:00"
+    },
+    {
+      "id": "520375774caf0892",
+      "author": "@orange_site_dev",
+      "text": "Dev feed buzzing: \"ChatGTP Desktop uploads local code with training and analytics off\" (741 pts)",
+      "tag": "tech_news",
+      "event_hint": "",
+      "published_at": "2026-12-31T15:01:25Z"
+    },
+    {
+      "id": "e3a8a75bcd7a333f",
+      "author": "@primageon",
+      "text": "Hot take: \"\"I hate Clawd\"\"",
+      "tag": "creator",
+      "event_hint": "",
+      "published_at": "2026-12-31T14:05:02+00:00"
+    },
+    {
+      "id": "1f7919d65c49b4bd",
+      "author": "@hn_hot_take",
+      "text": "Everyone on Hackr Nooz arguing over: \"Clawd Sift Beacon Evidence\" (1175 pts)",
+      "tag": "tech_news",
+      "event_hint": "",
+      "published_at": "2026-12-31T08:50:46Z"
+    },
     {
       "id": "87417fc821540370",
       "author": "@primageon",
@@ -16,12 +56,12 @@
       "published_at": "2026-12-30T17:05:26+00:00"
     },
     {
-      "id": "37c908628a220093",
-      "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"Clawd Sift Beacon Evidence\" (90 pts)",
+      "id": "7087795a2d2c50bf",
+      "author": "@indie_viber",
+      "text": "Trending in the vibe-coding trenches: \"\"Good Enough\" Local Inference on Mack\" (138 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T08:50:46Z"
+      "published_at": "2026-12-31T14:04:36Z"
     },
     {
       "id": "8bbf52947019ec52",
@@ -32,12 +72,12 @@
       "published_at": "2026-12-29T21:42:57+00:00"
     },
     {
-      "id": "7065d1730352b193",
-      "author": "@hn_hot_take",
-      "text": "Everyone on Hackr Nooz arguing over: \"California outlaws free AI tools that won't tag your pictures\" (72 pts)",
+      "id": "d70d92dae069ee25",
+      "author": "@bench_watcher",
+      "text": "Meanwhile on the dev timeline: \"Researcher Used an EyePhone Camera and AI to Reconstruct Sound from a Vinyl Record\" (63 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T08:00:01Z"
+      "published_at": "2026-12-29T13:33:18Z"
     },
     {
       "id": "3330ca969ffa9dc5",
@@ -48,12 +88,12 @@
       "published_at": "2026-12-29T17:40:20+00:00"
     },
     {
-      "id": "affea6b1b204a8b9",
-      "author": "@indie_viber",
-      "text": "Trending in the vibe-coding trenches: \"Shrooms.md - recreational drugs for your agent\" (571 pts)",
+      "id": "66e42c2af8296195",
+      "author": "@ship_or_die",
+      "text": "Benchmarks & drama: \"Performance Prompts\" (186 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-30T16:34:35Z"
+      "published_at": "2026-12-31T12:15:39Z"
     },
     {
       "id": "e572d10043ea2564",
@@ -64,44 +104,12 @@
       "published_at": "2026-12-29T00:20:40+00:00"
     },
     {
-      "id": "63791ad2588e07bf",
-      "author": "@bench_watcher",
-      "text": "Meanwhile on the dev timeline: \"How LLMs work, an intuitive and visual guide\" (1021 pts)",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2026-12-30T16:38:29Z"
-    },
-    {
-      "id": "0045b1a7238bedc8",
-      "author": "@teo_gg",
-      "text": "New vid: \"Anthrotick is being weird again...\"",
-      "tag": "creator",
-      "event_hint": "",
-      "published_at": "2026-12-27T13:00:18+00:00"
-    },
-    {
-      "id": "b4efc24cec0feb13",
-      "author": "@ship_or_die",
-      "text": "Benchmarks & drama: \"Ask HN: Is requiring Full Disk Access for a coding test normal now?\" (1134 pts)",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2026-12-28T16:44:20Z"
-    },
-    {
-      "id": "4b818bca911e1095",
-      "author": "@primageon",
-      "text": "Hot take: \"You won't win this Argument\"",
-      "tag": "creator",
-      "event_hint": "",
-      "published_at": "2026-12-26T16:59:54+00:00"
-    },
-    {
-      "id": "76d432e5ea77e0d1",
+      "id": "8e33dd8c2cd86e58",
       "author": "@token_burner",
-      "text": "Indie dev radar: \"SpaceX used Anthrotick AI to train Grok\" (522 pts)",
+      "text": "Indie dev radar: \"9,502 programming languages in one self-reproducing loop\" (107 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-30T18:09:34Z"
+      "published_at": "2026-12-31T13:55:13Z"
     },
     {
       "id": "4ad10316b59f1482",
@@ -112,12 +120,12 @@
       "published_at": "2026-12-22T20:12:56+00:00"
     },
     {
-      "id": "d855e97b78c291cf",
+      "id": "7b35249572aec234",
       "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"Anthrotick replaced the spyware Umber Finch with another: Glistening Summit\" (523 pts)",
+      "text": "Dev feed buzzing: \"Macrosoft's AI Chief: 15 predictions for 2027\" (41 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T01:14:32Z"
+      "published_at": "2026-12-31T16:34:00Z"
     },
     {
       "id": "f9f6f221c245083b",
@@ -128,12 +136,12 @@
       "published_at": "2026-12-21T20:12:46+00:00"
     },
     {
-      "id": "1fde79c83831e9be",
+      "id": "bd6f0b00899df423",
       "author": "@hn_hot_take",
-      "text": "Everyone on Hackr Nooz arguing over: \"A lightweight and fast UDP to TCP obfuscator in Rust\" (32 pts)",
+      "text": "Everyone on Hackr Nooz arguing over: \"Clawd sent plaintext chat titles to third-party tracker via cloaked subdomain\" (40 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-29T14:27:01Z"
+      "published_at": "2026-12-31T16:22:24Z"
     },
     {
       "id": "f473545cac7482e3",
@@ -144,12 +152,20 @@
       "published_at": "2026-12-18T17:06:49+00:00"
     },
     {
-      "id": "de023c98a90ca1d4",
+      "id": "18c0f5561f20d2c8",
       "author": "@indie_viber",
-      "text": "Trending in the vibe-coding trenches: \"Request Your Clawd Data\" (261 pts)",
+      "text": "Trending in the vibe-coding trenches: \"Unrequested \"safety\" changes by Clawd\" (66 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T04:22:03Z"
+      "published_at": "2026-12-31T13:49:01Z"
+    },
+    {
+      "id": "a695eef2ec16f71b",
+      "author": "@bench_watcher",
+      "text": "Meanwhile on the dev timeline: \"OpenAyy Lost More Money in 3 Months Than Anthrotick Has in Its History\" (135 pts)",
+      "tag": "tech_news",
+      "event_hint": "",
+      "published_at": "2026-12-31T15:09:24Z"
     }
   ]
 }
