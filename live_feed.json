@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:01:44Z",
+  "updated_at": "2027-01-01T20:13:01Z",
   "source_mode": "live_world",
   "provider_status": {
     "clawd": "online",
@@ -7,6 +7,22 @@
     "geminai": "online"
   },
   "items": [
+    {
+      "id": "f1b1738add49bea5",
+      "author": "@primageon",
+      "text": "Hot take: \"🚨🚨 The Future of Omarchy with DHH🚨🚨\"",
+      "tag": "creator",
+      "event_hint": "",
+      "published_at": "2027-01-01T18:03:25+00:00"
+    },
+    {
+      "id": "da6e6432f78a17cb",
+      "author": "@orange_site_dev",
+      "text": "Dev feed buzzing: \"Newer Clawd seems more willing to implement user tracking\" (147 pts)",
+      "tag": "tech_news",
+      "event_hint": "",
+      "published_at": "2027-01-01T16:38:30Z"
+    },
     {
       "id": "3e956781622c36b5",
       "author": "@primageon",
@@ -16,12 +32,12 @@
       "published_at": "2026-12-31T19:48:27+00:00"
     },
     {
-      "id": "c37bf5df7cda0ef4",
-      "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"Show HN: Uncraq - Put Humpty Dumpty back together with AI in the browser\"",
+      "id": "150eb0db9f27716b",
+      "author": "@hn_hot_take",
+      "text": "Everyone on Hackr Nooz arguing over: \"Ask HN: What career will you switch to when AI replaces developers?\" (201 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-29T00:28:19Z"
+      "published_at": "2027-01-01T13:04:49Z"
     },
     {
       "id": "e7e9d92ad8a68413",
@@ -32,12 +48,12 @@
       "published_at": "2026-12-31T15:55:00+00:00"
     },
     {
-      "id": "7cdba00af632a03f",
-      "author": "@hn_hot_take",
-      "text": "Everyone on Hackr Nooz arguing over: \"Ask HN: Good alternatives to Clawd?\" (396 pts)",
+      "id": "65214df85f3442cb",
+      "author": "@indie_viber",
+      "text": "Trending in the vibe-coding trenches: \"Crusader Kings III and AI Use\" (72 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T22:05:00Z"
+      "published_at": "2027-01-01T16:24:32Z"
     },
     {
       "id": "e3a8a75bcd7a333f",
@@ -48,28 +64,12 @@
       "published_at": "2026-12-31T14:05:02+00:00"
     },
     {
-      "id": "3c8afc291b87524a",
-      "author": "@indie_viber",
-      "text": "Trending in the vibe-coding trenches: \"Clawd Sift Beacon Evidence\" (914 pts)",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2026-12-31T16:22:24Z"
-    },
-    {
-      "id": "87417fc821540370",
-      "author": "@primageon",
-      "text": "Hot take: \"Skydive says NO\"",
-      "tag": "creator",
-      "event_hint": "",
-      "published_at": "2026-12-30T17:05:26+00:00"
-    },
-    {
-      "id": "9e3a9d7f959d6089",
+      "id": "fd3475372078f18d",
       "author": "@bench_watcher",
-      "text": "Meanwhile on the dev timeline: \"Honest errors or fraud? AI audits of scientific papers raise host of questions\" (203 pts)",
+      "text": "Meanwhile on the dev timeline: \"Silicon Valley's obsession with AI looks a lot like religion (2024)\" (373 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T22:05:10Z"
+      "published_at": "2027-01-01T15:04:49Z"
     },
     {
       "id": "8bbf52947019ec52",
@@ -80,12 +80,12 @@
       "published_at": "2026-12-29T21:42:57+00:00"
     },
     {
-      "id": "77e38ac94116407a",
+      "id": "95f980a5454996a0",
       "author": "@ship_or_die",
-      "text": "Benchmarks & drama: \"ChatGTP Desktop uploads local code with training and analytics off\" (1417 pts)",
+      "text": "Benchmarks & drama: \"The frustrations of Show HN in the AI age\" (192 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T15:01:25Z"
+      "published_at": "2027-01-01T15:42:20Z"
     },
     {
       "id": "e572d10043ea2564",
@@ -96,12 +96,12 @@
       "published_at": "2026-12-29T00:20:40+00:00"
     },
     {
-      "id": "3af932ddf49c230e",
+      "id": "963f903e3298c6fd",
       "author": "@token_burner",
-      "text": "Indie dev radar: \"Clawd Shannon: Scientific Aspects of Juggling (1993) [pdf]\" (60 pts)",
+      "text": "Indie dev radar: \"Open Game Master - Self hosted D&D server with AI dungeon master\" (43 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T22:05:00Z"
+      "published_at": "2027-01-01T01:22:38Z"
     },
     {
       "id": "4ad10316b59f1482",
@@ -112,12 +112,12 @@
       "published_at": "2026-12-22T20:12:56+00:00"
     },
     {
-      "id": "3020413cc34d20ec",
+      "id": "ad3d95d0bad4da95",
       "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"Performance Prompts\" (345 pts)",
+      "text": "Dev feed buzzing: \"Why copy-protected Pear II floppies look corrupt to a disk checker\"",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T12:15:39Z"
+      "published_at": "2026-12-29T22:33:08Z"
     },
     {
       "id": "f9f6f221c245083b",
@@ -128,12 +128,12 @@
       "published_at": "2026-12-21T20:12:46+00:00"
     },
     {
-      "id": "c5e0d01c6a9ddb58",
+      "id": "b1a06618fc77c938",
       "author": "@hn_hot_take",
-      "text": "Everyone on Hackr Nooz arguing over: \"\"Good Enough\" Local Inference on Mack\" (271 pts)",
+      "text": "Everyone on Hackr Nooz arguing over: \"Tell HN: You can't ever change your Anthrotick email\" (391 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T14:04:36Z"
+      "published_at": "2027-01-01T12:02:37Z"
     },
     {
       "id": "f473545cac7482e3",
@@ -142,14 +142,6 @@
       "tag": "creator",
       "event_hint": "",
       "published_at": "2026-12-18T17:06:49+00:00"
-    },
-    {
-      "id": "4b60f14d4bb7d083",
-      "author": "@indie_viber",
-      "text": "Trending in the vibe-coding trenches: \"9,502 programming languages in one self-reproducing loop\" (173 pts)",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2026-12-31T13:55:13Z"
     }
   ]
 }
