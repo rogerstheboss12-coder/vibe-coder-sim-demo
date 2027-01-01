@@ -1,171 +1,91 @@
 {
-  "updated_at": "2026-12-31T23:21:18Z",
+  "updated_at": "2027-01-01T03:53:24Z",
   "source_mode": "live_world",
   "provider_status": {
-    "clawd": "degraded",
+    "clawd": "online",
     "openayy": "online",
     "geminai": "online"
   },
   "items": [
     {
-      "id": "7e20a1bf5f67ccf4",
-      "author": "@clawd_status",
-      "text": "Clawd Status Alert [DEGRADED PERFORMANCE]: Partially Degraded Service - devs switching to local Mack Mini weights!",
-      "tag": "status",
-      "event_hint": "rate_limit_529",
-      "published_at": "2026-12-31T23:21:18Z"
-    },
-    {
-      "id": "3e956781622c36b5",
-      "author": "@primageon",
-      "text": "Hot take: \"WTF is Anthrotick doing\"",
-      "tag": "creator",
-      "event_hint": "",
-      "published_at": "2026-12-31T19:48:27+00:00"
-    },
-    {
-      "id": "82f78016cd1e8f7d",
+      "id": "a69c5a5c21dd000e",
       "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"Clawd Sift Beacon Evidence\" (552 pts)",
+      "text": "Dev feed buzzing: \"Three low-cost models scored above Clawd Opus 5.5 on 28 coding tasks\" (48 pts)",
+      "tag": "tech_news",
+      "event_hint": "",
+      "published_at": "2027-01-01T02:27:19Z"
+    },
+    {
+      "id": "9150a52bcc35ef8e",
+      "author": "@hn_hot_take",
+      "text": "Everyone on Hackr Nooz arguing over: \"Clawd Sift Beacon Evidence\" (722 pts)",
       "tag": "tech_news",
       "event_hint": "",
       "published_at": "2026-12-31T16:22:24Z"
     },
     {
-      "id": "e7e9d92ad8a68413",
-      "author": "@teo_gg",
-      "text": "New vid: \"I made a new thing\"",
-      "tag": "creator",
+      "id": "ebe084e7f366ffb2",
+      "author": "@indie_viber",
+      "text": "Trending in the vibe-coding trenches: \"Tell HN: Today I have some hope about programming\" (47 pts)",
+      "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T15:55:00+00:00"
+      "published_at": "2027-01-01T02:45:08Z"
     },
     {
-      "id": "f90b85234987014b",
-      "author": "@hn_hot_take",
-      "text": "Everyone on Hackr Nooz arguing over: \"Honest errors or fraud? AI audits of scientific papers raise host of questions\" (49 pts)",
+      "id": "70df6731203de4a9",
+      "author": "@bench_watcher",
+      "text": "Meanwhile on the dev timeline: \"Ask HN: Good Alternatives to Clawd?\" (185 pts)",
+      "tag": "tech_news",
+      "event_hint": "",
+      "published_at": "2026-12-31T22:05:00Z"
+    },
+    {
+      "id": "e815205778e8ffeb",
+      "author": "@ship_or_die",
+      "text": "Benchmarks & drama: \"Honest errors or fraud? AI audits of scientific papers raise host of questions\" (145 pts)",
       "tag": "tech_news",
       "event_hint": "",
       "published_at": "2026-12-31T22:05:10Z"
     },
     {
-      "id": "e3a8a75bcd7a333f",
-      "author": "@primageon",
-      "text": "Hot take: \"\"I hate Clawd\"\"",
-      "tag": "creator",
+      "id": "a0449b7417839312",
+      "author": "@token_burner",
+      "text": "Indie dev radar: \"AI isn't out of control. Its CEOs are\" (125 pts)",
+      "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T14:05:02+00:00"
+      "published_at": "2027-01-01T01:20:18Z"
     },
     {
-      "id": "bc0c544d7364032a",
-      "author": "@indie_viber",
-      "text": "Trending in the vibe-coding trenches: \"ChatGTP Desktop uploads local code with training and analytics off\" (1240 pts)",
+      "id": "58970fc782315291",
+      "author": "@orange_site_dev",
+      "text": "Dev feed buzzing: \"ChatGTP Desktop uploads local code with training and analytics off\" (1348 pts)",
       "tag": "tech_news",
       "event_hint": "",
       "published_at": "2026-12-31T15:01:25Z"
     },
     {
-      "id": "87417fc821540370",
-      "author": "@primageon",
-      "text": "Hot take: \"Skydive says NO\"",
-      "tag": "creator",
-      "event_hint": "",
-      "published_at": "2026-12-30T17:05:26+00:00"
-    },
-    {
-      "id": "9d2b646b7f991044",
-      "author": "@bench_watcher",
-      "text": "Meanwhile on the dev timeline: \"Opus 5.6 refuses to engage in jokes about Anthrotick or Dario\" (224 pts)",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2026-12-31T21:12:35Z"
-    },
-    {
-      "id": "8bbf52947019ec52",
-      "author": "@teo_gg",
-      "text": "New vid: \"Clawd gave up. I didn't.\"",
-      "tag": "creator",
-      "event_hint": "",
-      "published_at": "2026-12-29T21:42:57+00:00"
-    },
-    {
-      "id": "590fed4f630d695d",
-      "author": "@ship_or_die",
-      "text": "Benchmarks & drama: \"\"Good Enough\" Local Inference on Mack\" (235 pts)",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2026-12-31T14:04:36Z"
-    },
-    {
-      "id": "e572d10043ea2564",
-      "author": "@teo_gg",
-      "text": "New vid: \"Please stop using SSH\"",
-      "tag": "creator",
-      "event_hint": "",
-      "published_at": "2026-12-29T00:20:40+00:00"
-    },
-    {
-      "id": "d5f0c3dd1a53be77",
-      "author": "@token_burner",
-      "text": "Indie dev radar: \"Performance Prompts\" (289 pts)",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2026-12-31T12:15:39Z"
-    },
-    {
-      "id": "4ad10316b59f1482",
-      "author": "@firechip_dev",
-      "text": "100-sec drop: \"Anthrotick's best model now comes with a very long naughty list...\"",
-      "tag": "creator",
-      "event_hint": "",
-      "published_at": "2026-12-22T20:12:56+00:00"
-    },
-    {
-      "id": "1dbf3e4249eceedb",
-      "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"Ask HN: Good Alternatives to Clawd?\"",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2026-12-31T22:05:00Z"
-    },
-    {
-      "id": "f9f6f221c245083b",
-      "author": "@firechip_dev",
-      "text": "100-sec drop: \"Did Anthrotick just kill Rust?\"",
-      "tag": "creator",
-      "event_hint": "",
-      "published_at": "2026-12-21T20:12:46+00:00"
-    },
-    {
-      "id": "88c9616e795f1b87",
+      "id": "6e5398c649100938",
       "author": "@hn_hot_take",
-      "text": "Everyone on Hackr Nooz arguing over: \"Researcher Used an EyePhone Camera and AI to Reconstruct Sound from a Vinyl Record\" (126 pts)",
+      "text": "Everyone on Hackr Nooz arguing over: \"From Requests to Programs: Agent-Aware Scheduling in vLLM-Router\"",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-29T13:33:18Z"
+      "published_at": "2027-01-01T01:24:45Z"
     },
     {
-      "id": "f473545cac7482e3",
-      "author": "@firechip_dev",
-      "text": "100-sec drop: \"Computers have 11 years left to learn how to count...\"",
-      "tag": "creator",
-      "event_hint": "",
-      "published_at": "2026-12-18T17:06:49+00:00"
-    },
-    {
-      "id": "546953ae28f29112",
+      "id": "6d3d33d393bf7f48",
       "author": "@indie_viber",
-      "text": "Trending in the vibe-coding trenches: \"Clawd Shannon: Scientific Aspects of Juggling (1993) [pdf]\"",
+      "text": "Trending in the vibe-coding trenches: \"Open Game Master - Self Hosted D&D Server with AI DM\"",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T22:05:00Z"
+      "published_at": "2027-01-01T01:22:38Z"
     },
     {
-      "id": "fccb73fb203ba9cb",
+      "id": "02e12828e430b114",
       "author": "@bench_watcher",
-      "text": "Meanwhile on the dev timeline: \"9,502 programming languages in one self-reproducing loop\" (151 pts)",
+      "text": "Meanwhile on the dev timeline: \"Ask HN: What explains Anthrotick's recent string of unpopular decisions?\" (100 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2026-12-31T13:55:13Z"
+      "published_at": "2026-12-31T23:58:38Z"
     }
   ]
 }
