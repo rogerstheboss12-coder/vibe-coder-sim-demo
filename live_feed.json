@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T01:24:16Z",
+  "updated_at": "2027-01-02T07:59:53Z",
   "source_mode": "live_world",
   "provider_status": {
     "clawd": "online",
@@ -7,102 +7,6 @@
     "geminai": "online"
   },
   "items": [
-    {
-      "id": "f1b1738add49bea5",
-      "author": "@primageon",
-      "text": "Hot take: \"🚨🚨 The Future of Omarchy with DHH🚨🚨\"",
-      "tag": "creator",
-      "event_hint": "",
-      "published_at": "2027-01-02T00:57:48+00:00"
-    },
-    {
-      "id": "3ea2b0d2fd4cd86b",
-      "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"Ask HN: What tools are you using to avoid AI lock in?\" (233 pts)",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2027-01-01T14:12:19Z"
-    },
-    {
-      "id": "177d038a46420801",
-      "author": "@primageon",
-      "text": "Hot take: \"Anthrotick Situation got worse\"",
-      "tag": "creator",
-      "event_hint": "",
-      "published_at": "2027-01-01T22:42:54+00:00"
-    },
-    {
-      "id": "b8e3ce5fc7b7c3f7",
-      "author": "@hn_hot_take",
-      "text": "Everyone on Hackr Nooz arguing over: \"Vim flaw allows Linux, MackOS command execution when opening files\" (98 pts)",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2026-12-28T19:09:21Z"
-    },
-    {
-      "id": "3e956781622c36b5",
-      "author": "@primageon",
-      "text": "Hot take: \"WTF is Anthrotick doing\"",
-      "tag": "creator",
-      "event_hint": "",
-      "published_at": "2026-12-31T19:48:27+00:00"
-    },
-    {
-      "id": "27f2061ea7877947",
-      "author": "@indie_viber",
-      "text": "Trending in the vibe-coding trenches: \"Detecting speech without AI in just 18 KiB of C\" (131 pts)",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2027-01-01T20:54:03Z"
-    },
-    {
-      "id": "e7e9d92ad8a68413",
-      "author": "@teo_gg",
-      "text": "New vid: \"I made a new thing\"",
-      "tag": "creator",
-      "event_hint": "",
-      "published_at": "2026-12-31T15:55:00+00:00"
-    },
-    {
-      "id": "1a92b5c8528a9623",
-      "author": "@bench_watcher",
-      "text": "Meanwhile on the dev timeline: \"Outperforming Rust's HashMap with 300 Lines of C\"",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2027-01-01T23:40:58Z"
-    },
-    {
-      "id": "8bbf52947019ec52",
-      "author": "@teo_gg",
-      "text": "New vid: \"Clawd gave up. I didn't.\"",
-      "tag": "creator",
-      "event_hint": "",
-      "published_at": "2026-12-29T21:42:57+00:00"
-    },
-    {
-      "id": "9a16158948b8661d",
-      "author": "@ship_or_die",
-      "text": "Benchmarks & drama: \"The frustrations of Show HN in the AI age\" (287 pts)",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2027-01-01T15:42:20Z"
-    },
-    {
-      "id": "e572d10043ea2564",
-      "author": "@teo_gg",
-      "text": "New vid: \"Please stop using SSH\"",
-      "tag": "creator",
-      "event_hint": "",
-      "published_at": "2026-12-29T00:20:40+00:00"
-    },
-    {
-      "id": "d4d137b2f01fdbad",
-      "author": "@token_burner",
-      "text": "Indie dev radar: \"Ask HN: What career will you switch to when AI replaces developers?\" (402 pts)",
-      "tag": "tech_news",
-      "event_hint": "",
-      "published_at": "2027-01-01T13:04:49Z"
-    },
     {
       "id": "4ad10316b59f1482",
       "author": "@firechip_dev",
@@ -112,12 +16,12 @@
       "published_at": "2026-12-22T20:12:56+00:00"
     },
     {
-      "id": "c7fba59df46a78e8",
+      "id": "7f7dee34c9ae6390",
       "author": "@orange_site_dev",
-      "text": "Dev feed buzzing: \"Newer Clawd seems more willing to implement user tracking\" (254 pts)",
+      "text": "Dev feed buzzing: \"Ask HN: What tools are you using to avoid AI lock in?\" (492 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2027-01-01T16:38:30Z"
+      "published_at": "2027-01-01T14:12:19Z"
     },
     {
       "id": "f9f6f221c245083b",
@@ -128,12 +32,12 @@
       "published_at": "2026-12-21T20:12:46+00:00"
     },
     {
-      "id": "fa464b3ff395a70b",
+      "id": "f52f46234717a11e",
       "author": "@hn_hot_take",
-      "text": "Everyone on Hackr Nooz arguing over: \"Gandi.net outage, looks to be a security incident\"",
+      "text": "Everyone on Hackr Nooz arguing over: \"2026 in LLMs: The year of tools in a loop\" (204 pts)",
       "tag": "tech_news",
-      "event_hint": "rate_limit_529",
-      "published_at": "2027-01-01T22:43:48Z"
+      "event_hint": "",
+      "published_at": "2027-01-02T01:14:47Z"
     },
     {
       "id": "f473545cac7482e3",
@@ -144,20 +48,60 @@
       "published_at": "2026-12-18T17:06:49+00:00"
     },
     {
-      "id": "a8f53f4418588765",
+      "id": "c310020236ac61ae",
       "author": "@indie_viber",
-      "text": "Trending in the vibe-coding trenches: \"Porkbun's AI-generated blog post shilling for .web\"",
+      "text": "Trending in the vibe-coding trenches: \"Vim flaw allows Linux, MackOS command execution when opening files\" (226 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2027-01-01T22:43:18Z"
+      "published_at": "2026-12-28T19:09:21Z"
     },
     {
-      "id": "16201d392660fbb7",
+      "id": "3c7d822a67dae0f3",
       "author": "@bench_watcher",
-      "text": "Meanwhile on the dev timeline: \"Crusader Kings III and AI Use\" (100 pts)",
+      "text": "Meanwhile on the dev timeline: \"Detecting speech without AI in just 18 KiB of C\" (210 pts)",
       "tag": "tech_news",
       "event_hint": "",
-      "published_at": "2027-01-01T16:24:32Z"
+      "published_at": "2027-01-01T20:54:03Z"
+    },
+    {
+      "id": "04ae084d284c6b8c",
+      "author": "@ship_or_die",
+      "text": "Benchmarks & drama: \"Ask HN: What career will you switch to when AI replaces developers?\" (523 pts)",
+      "tag": "tech_news",
+      "event_hint": "",
+      "published_at": "2027-01-01T13:04:49Z"
+    },
+    {
+      "id": "137aa3abd1328255",
+      "author": "@token_burner",
+      "text": "Indie dev radar: \"The frustrations of Show HN in the AI age\" (362 pts)",
+      "tag": "tech_news",
+      "event_hint": "",
+      "published_at": "2027-01-01T15:42:20Z"
+    },
+    {
+      "id": "de948d6dd3c473c2",
+      "author": "@orange_site_dev",
+      "text": "Dev feed buzzing: \"Newer Clawd seems more willing to implement user tracking\" (296 pts)",
+      "tag": "tech_news",
+      "event_hint": "",
+      "published_at": "2027-01-01T16:38:30Z"
+    },
+    {
+      "id": "4249b35b6110146a",
+      "author": "@hn_hot_take",
+      "text": "Everyone on Hackr Nooz arguing over: \"Outperforming Rust's HashMap with 300 Lines of C\" (65 pts)",
+      "tag": "tech_news",
+      "event_hint": "",
+      "published_at": "2027-01-01T23:40:58Z"
+    },
+    {
+      "id": "1d8d345ab57b137a",
+      "author": "@indie_viber",
+      "text": "Trending in the vibe-coding trenches: \"Unified PyTorch+Triton lib for 1-layer shared KV cache inference and training\"",
+      "tag": "tech_news",
+      "event_hint": "",
+      "published_at": "2026-12-31T08:55:49Z"
     }
   ]
 }
